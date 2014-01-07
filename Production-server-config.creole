@@ -112,13 +112,6 @@ groups:
     Format: '(%g)%p: %m'
     ShownGroup: Obsidian
     TagColor: '&1'
-  MilkyKing:
-    Prefix: '&e'
-    Suffix: '&b'
-    Muffix: '&7'
-    Format: '(%g)[+]%p: %m'
-    ShownGroup: Milky&9King&e
-    TagColor: '&1'
   Moderator:
     Prefix: '&5'
     Suffix: '&d'
@@ -147,13 +140,6 @@ groups:
     Format: '[%g]%p: %m'
     ShownGroup: Owner
     TagColor: '&e'
-  Architect:
-    Prefix: '&6'
-    Suffix: '&e'
-    Muffix: '&f'
-    Format: '[%g]%p: %m'
-    ShownGroup: Architect
-    TagColor: '&6'
 options:
   debug: false
   import: false
