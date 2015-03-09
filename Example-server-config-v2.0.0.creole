@@ -1,4 +1,4 @@
-This is the config that my server uses to format chat.
+This is the default config.
 {{{
 # ColoredGroups v${project.version} Configuration
 # Support: http://dev.bukkit.org/bukkit-plugins/coloredgroups/
