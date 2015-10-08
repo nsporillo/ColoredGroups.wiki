@@ -1,0 +1,6 @@
+|**Permission**|**Description**|
+|coloredgroups.create|Access to /cg create|
+|coloredgroups.import|Access to /cg import|
+|coloredgroups.reload|Access to /cg reload|
+|coloredgroups.test|Access to /cg test|
+|coloredgroups.coloredchat|Use color codes in chat|
